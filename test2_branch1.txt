@@ -1,0 +1,2 @@
+This file is just created to check the merging from the CLI. 
+So from branch 1 -> master using CLI.
