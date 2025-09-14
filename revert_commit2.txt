@@ -1,0 +1,1 @@
+THis is created to check if the branch1 created file is visible in master on checkout.
